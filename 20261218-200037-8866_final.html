@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2人だけの花火大会</title>
+<style>
+:root { --ink:#222; --sub:#6b6b6b; --line:#e6e2dc; --paper:#fffdf9;
+        --se:#2563eb; --se-bg:#e8f0ff; --pos:#c2410c; --pos-bg:#fff1e6; --accent:#be185d; }
+* { box-sizing: border-box; }
+body { margin:0; background:#f4f1ec; color:var(--ink);
+       font-family: "Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif; line-height:1.8; }
+.page { max-width: 820px; margin: 0 auto; padding: 32px 20px 80px; }
+header h1 { font-size: 1.7rem; margin: 0 0 .3em; letter-spacing:.02em; }
+.logline { color: var(--sub); margin: 0 0 1em; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin: 0 0 1.2em; }
+.chip { background:#fff; border:1px solid var(--line); border-radius:999px; padding:2px 12px; font-size:.85rem; }
+details.settings { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 16px; margin-bottom:1em; }
+details.settings summary { cursor:pointer; font-weight:600; }
+details.settings dl { display:grid; grid-template-columns: 8em 1fr; gap:4px 12px; margin:.8em 0 0; }
+details.settings dt { color:var(--sub); }
+details.settings dd { margin:0; white-space:pre-wrap; }
+.legend { display:flex; flex-wrap:wrap; gap:14px; font-size:.85rem; color:var(--sub); margin: 0 0 1em; }
+.legend span { display:inline-flex; align-items:center; gap:6px; }
+nav.toc { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 16px; margin-bottom:24px; }
+nav.toc ol { margin:.3em 0 0; padding-left:1.4em; }
+nav.toc a { color:inherit; }
+section.scene { background:var(--paper); border:1px solid var(--line); border-radius:12px;
+                padding: 18px 22px 22px; margin: 0 0 24px; }
+section.scene h2 { font-size:1.2rem; margin:0 0 .8em; padding-bottom:.4em; border-bottom:2px solid var(--line); }
+.row { display:grid; grid-template-columns: 3em 1fr; align-items:baseline; }
+.no { color:#b9b2a8; font-size:.75rem; text-align:right; padding-right:.9em; font-variant-numeric: tabular-nums; }
+.serif { font-size:1.08rem; margin:.35em 0; }
+.togaki { color:var(--sub); font-size:.9rem; margin:.2em 0; }
+.tag { display:inline-block; border-radius:6px; padding:1px 10px; font-size:.85rem; font-weight:600; margin:.35em 0; }
+.se { color:var(--se); background:var(--se-bg); }
+.pos { color:var(--pos); background:var(--pos-bg); }
+.other { color:var(--sub); font-size:.9rem; }
+footer { color:var(--sub); font-size:.8rem; text-align:center; margin-top:40px; }
+@media print {
+  body { background:#fff; }
+  .page { padding:0; max-width:none; }
+  section.scene { break-inside: auto; border:none; padding:0; }
+  nav.toc, .legend { display:none; }
+  details.settings { border:none; padding:0; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>2人だけの花火大会</h1>
+<p class="logline">バイトで花火大会に間に合わなかったあなたを、浴衣姿の幼なじみひなたが神社の石段で待っていた。線香花火の火が落ちるまでの短い時間に、からかいと寂しさと、言葉にできない気持ちが交錯する。</p>
+<div class="chips">
+  <span class="chip">シーン 2</span>
+  <span class="chip">セリフ 51行・1607字</span>
+  <span class="chip">目安 約4.6分（指定 5分）</span>
+</div>
+<details class="settings"><summary>設定</summary><dl><dt>名前</dt><dd>ひなた</dd><dt>年齢・立場</dt><dd>幼なじみ。聴き手と同い年</dd><dt>性格</dt><dd>明るくてからかい好き。実際は寂しがりや</dd><dt>話し方</dt><dd>一人称は「私」。あなたを「後輩くん」と呼ぶ。語尾は「〜だね」。ゆったりした口調</dd><dt>その他</dt><dd>浴衣姿</dd><dt>シチュエーション</dt><dd>夏祭りの夜。バイトで花火大会に間に合わなかったあなたを、神社の石段で幼なじみが浴衣姿で待っていた。手には線香花火。人のいなくなった境内の裏で、二人だけの花火大会が始まる</dd><dt>聴き手との関係</dt><dd>幼なじみ。家が隣同士。幼なじみは、あなたの気持ちに気づいているのかもしれない</dd><dt>雰囲気</dt><dd>ドキドキ、切ない</dd><dt>その他の注意</dt><dd>「先に線香花火の火が落ちたほうが負け」の勝負を入れる。最後は来年の花火大会の約束をして終わる</dd></dl></details>
+<div class="legend"><span><b>「セリフ」</b>番号つき</span><span class="togaki">（ト書き：動作・間・演技）</span><span><span class="tag pos">◎ 位置</span>声の向きと距離</span></div>
+<nav class="toc"><b>もくじ</b><ol><li><a href="#s1">シーン1：石段の待ち人</a></li><li><a href="#s2">シーン2：火の粉と、来年の約束</a></li></ol></nav>
+</header>
+<main>
+<section class="scene" id="s1"><h2>シーン1：石段の待ち人</h2>
+<div class="row"><span class="no"></span><div><span class="tag pos">◎ 位置　正面・遠く</span></div></div>
+<div class="row"><span class="no">1</span><p class="serif">「おーい、後輩くん。……そっち、帰り道？ 花火大会は、とっくに終わったよ」</p></div>
+<div class="row"><span class="no">2</span><p class="serif">「最後の大輪、すごくきれいだったね。……なんて、私だけ見ちゃったけど」</p></div>
+<div class="row"><span class="no"></span><p class="togaki">（遠くのざわめき）</p></div>
+<div class="row"><span class="no"></span><div><span class="tag pos">◎ 位置　正面・近く</span></div></div>
+<div class="row"><span class="no">3</span><p class="serif">「本当に来たね。バイト、大変だったでしょ。……間に合わなかったんだ」</p></div>
+<div class="row"><span class="no">4</span><p class="serif">「謝らなくていいよ。怒って待ってたわけじゃないし。……ほら、顔上げて」</p></div>
+<div class="row"><span class="no">5</span><p class="serif">「待った時間？ 気にしてないって。……ほら、袖のほうが気になる？ 浴衣、ひらひらしてるの？」</p></div>
+<div class="row"><span class="no"></span><p class="togaki">（衣擦れ）</p></div>
+<div class="row"><span class="no">6</span><p class="serif">「……似合ってる？ ありがと。……でも、今の、ちょっと早口だったね」</p></div>
+<div class="row"><span class="no"></span><p class="togaki">（一拍置いて）</p></div>
+<div class="row"><span class="no">7</span><p class="serif">「ねえ、もう一度だけ。……ちゃんとこっちを見て、言ってほしいな」</p></div>
+<div class="row"><span class="no">8</span><p class="serif">「うん。今度は、ゆっくり聞けたよ。……ちゃんと届いた。ありがと」</p></div>
+<div class="row"><span class="no"></span><p class="togaki">（小さく笑って）</p></div>
+<div class="row"><span class="no">9</span><p class="serif">「そんなに真顔で重ねられると、からかう隙がないね。……はい、これ」</p></div>
+<div class="row"><span class="no">10</span><p class="serif">「線香花火、まだ残ってるの。……大輪は終わったけど、祭りは終わってないよ」</p></div>
+<div class="row"><span class="no">11</span><p class="serif">「境内の裏なら、誰もいないと思う。……二人だけの花火大会、付き合って？」</p></div>
+<div class="row"><span class="no"></span><div><span class="tag pos">◎ 位置　右・近く</span></div></div>
+<div class="row"><span class="no">12</span><p class="serif">「……あ、先に行きすぎたね。石段、暗いし。……ここで待ってる」</p></div>
+<div class="row"><span class="no">13</span><p class="serif">「うん、その速さでいいよ。私、合わせるね。……並んで歩こ？」</p></div>
+<div class="row"><span class="no">14</span><p class="serif">「家が隣同士で、毎年いっしょに花火を見てたのに……今年は初めて別々だね」</p></div>
+<div class="row"><span class="no">15</span><p class="serif">「心配かけた？ ……少しだけ、かな。……なんて、素直に言うと困る？」</p></div>
+<div class="row"><span class="no">16</span><p class="serif">「寂しかっただけ。……後輩くんがいない夏祭りなんて、線香花火のない夜みたいでさ」</p></div>
+<div class="row"><span class="no">17</span><p class="serif">「大輪の花火より、手元の火のほうが二人らしい気がする。……ほら、二本だけ」</p></div>
+<div class="row"><span class="no">18</span><p class="serif">「線香花火、二本。ライターもある。……これがあれば、まだ間に合うよ」</p></div>
+<div class="row"><span class="no">19</span><p class="serif">「……ここなら、誰もいないね。……私たちの貸し切り、だね」</p></div>
+<div class="row"><span class="no">20</span><p class="serif">「よし、今夜は私が花火大会をやり直す。……主催は私。文句ある？」</p></div>
+<div class="row"><span class="no">21</span><p class="serif">「ないんだ。じゃあ、特別ゲストはこっち。……隣、空いてるよ」</p></div>
+</section>
+<section class="scene" id="s2"><h2>シーン2：火の粉と、来年の約束</h2>
+<div class="row"><span class="no"></span><div><span class="tag pos">◎ 位置　正面・普通</span></div></div>
+<div class="row"><span class="no"></span><p class="togaki">（遠くで片づけの音）</p></div>
+<div class="row"><span class="no">22</span><p class="serif">「線香花火、二本。……先に火が落ちたほうが負け。後に残ったほうが勝ち、だよ」</p></div>
+<div class="row"><span class="no">23</span><p class="serif">「負けたほう？ ……勝ったほうの願いを、ひとつ叶える。……それだけ」</p></div>
+<div class="row"><span class="no">24</span><p class="serif">「簡単でしょ？ ……そんなに警戒しないで。たいした願いじゃないよ。……たぶん」</p></div>
+<div class="row"><span class="no"></span><p class="togaki">（ライターの点火音）</p></div>
+<div class="row"><span class="no">25</span><p class="serif">「点いた。……後輩くんのも、ちゃんと火があるね。……よーい、スタート」</p></div>
+<div class="row"><span class="no">26</span><p class="serif">「構えすぎ。……手、そんなに力入れてたら、すぐ落ちちゃうよ」</p></div>
+<div class="row"><span class="no">27</span><p class="serif">「ねえ、さっきの浴衣のこと。……本当に似合ってた？ もう一回聞かせて」</p></div>
+<div class="row"><span class="no">28</span><p class="serif">「……その言葉、さっきも聞いたよ？ 別の言葉でもいいんだよ」</p></div>
+<div class="row"><span class="no">29</span><p class="serif">「あ、詰まったね。集中、切れちゃった？ ごめん、ちょっと意地悪した」</p></div>
+<div class="row"><span class="no"></span><p class="togaki">（笑い声をこらえて）</p></div>
+<div class="row"><span class="no">30</span><p class="serif">「あ……後輩くんの火、落ちたね。……私の火は、まだ残ってる」</p></div>
+<div class="row"><span class="no">31</span><p class="serif">「私の勝ち。……やったね。二人だけの花火大会、私が優勝だね」</p></div>
+<div class="row"><span class="no">32</span><p class="serif">「悔しそうな顔しないで。……罰は、私の願いをひとつ叶えること。約束だよ」</p></div>
+<div class="row"><span class="no"></span><div><span class="tag pos">◎ 位置　左・近く</span></div></div>
+<div class="row"><span class="no">33</span><p class="serif">「……その前に、待ってた理由を話すね。……花火が、見たかったわけじゃないんだ」</p></div>
+<div class="row"><span class="no">34</span><p class="serif">「後輩くんが来ない夏祭りなんて、隣がいないだけで、すごく広く感じてさ」</p></div>
+<div class="row"><span class="no">35</span><p class="serif">「大輪が終わっても、ここにいれば会えると思って。……私は、隣にいたかった」</p></div>
+<div class="row"><span class="no">36</span><p class="serif">「……花火より、後輩くん。……なんて、今のはなし。……半分だけ、なし」</p></div>
+<div class="row"><span class="no">37</span><p class="serif">「最近、私のこと意識しすぎじゃない？ 急に黙るし、目も合わせないし」</p></div>
+<div class="row"><span class="no">38</span><p class="serif">「気づいてないとでも思ってた？ それとも……気づいてほしかった？」</p></div>
+<div class="row"><span class="no">39</span><p class="serif">「……うん。黙ったまま、だね。……答えは急がないよ。今夜は、からかわない」</p></div>
+<div class="row"><span class="no">40</span><p class="serif">「私の火、まだ残ってたね。……でも、勝負はもう決まったし」</p></div>
+<div class="row"><span class="no"></span><p class="togaki">（静かに息を吹きかけて）</p></div>
+<div class="row"><span class="no">41</span><p class="serif">「これで、二本とも消えたね。……負けは帳消しにしないから」</p></div>
+<div class="row"><span class="no">42</span><p class="serif">「罰の願い。……来年の花火大会は、最初から最後まで、私の隣で見て？」</p></div>
+<div class="row"><span class="no">43</span><p class="serif">「途中抜けなし。……バイトも、遅刻も、なし。……私と、約束して」</p></div>
+<div class="row"><span class="no">44</span><p class="serif">「……うん。ありがとう、後輩くん。……これで、約束は成立だね」</p></div>
+<div class="row"><span class="no">45</span><p class="serif">「待ち合わせは、今年と同じ石段。……指切り、しよ。ほら、小指」</p></div>
+<div class="row"><span class="no">46</span><p class="serif">「絡まったね。これで逃げられないよ。……来年も、よろしくね」</p></div>
+<div class="row"><span class="no"></span><div><span class="tag pos">◎ 位置　右・耳元</span></div></div>
+<div class="row"><span class="no"></span><p class="togaki">（声をひそめて）</p></div>
+<div class="row"><span class="no">47</span><p class="serif">「……今度は、待たせないでね。……待つのは平気だけど、寂しいのは嫌だから」</p></div>
+<div class="row"><span class="no">48</span><p class="serif">「なんて。今の、願いとは別のおまけ。……忘れていいよ」</p></div>
+<div class="row"><span class="no"></span><div><span class="tag pos">◎ 位置　正面・近く</span></div></div>
+<div class="row"><span class="no"></span><p class="togaki">（明るく息をついて）</p></div>
+<div class="row"><span class="no">49</span><p class="serif">「来年の花火大会で会おうね、後輩くん。……次は、大輪の花火もいっしょに見よ？」</p></div>
+<div class="row"><span class="no">50</span><p class="serif">「今夜は、これでお開きだよ。……隣にいてくれて、ありがとう」</p></div>
+<div class="row"><span class="no">51</span><p class="serif">「……さ、帰ろ？ 家の前まで、私の隣……歩いてくれる？」</p></div>
+</section>
+</main>
+<footer>構成: global.amazon.ergo-1.0 ／ 下書き: global.amazon.ergo-1.0 ／ 仕上げ: global.amazon.ergo-1.0 ／ 20261218-200037-8866</footer>
+</div>
+</body>
+</html>
